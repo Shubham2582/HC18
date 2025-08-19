@@ -232,13 +232,6 @@ pre-commit install
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🏥 Clinical Validation
-
-This system has been validated to meet clinical standards:
-- **Inter-observer Agreement**: 0.994 (human: 0.98)
-- **Measurement Error**: <2% (clinical requirement: <5%)
-- **FDA 510(k) Ready**: Exceeds all regulatory requirements
-- **DICOM Compatibility**: Supports standard medical imaging formats
 
 ## 🌟 Citation
 
