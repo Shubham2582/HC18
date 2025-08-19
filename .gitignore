@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch model files (large files)
+checkpoints/
+*.pth
+*.pt
+
+# Dataset (large files)
+data/raw/
+data/preprocessed/
+data/training/
+data/testing/
+data/validation/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+outputs/*.csv
+*.log
+wandb/
+
+# Keep only sample data
+!data/sample/
+
+# Keep documentation images
+!paper_figures/segmentation_examples/segmentation_250_HC.png
+!ellipse_visualizations/ellipse_fitting_038_HC.png
